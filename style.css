@@ -1,0 +1,95 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #7b2ff7, #f107a3);
+      transition: background-color 0.5s ease;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+    }
+    header {
+      text-align: center;
+      color: rgb(150, 43, 43);
+      margin-top: 60px;
+    }
+    header h1 {
+      font-size: 2.2em;
+      margin-bottom: 0.3em;
+    }
+    header p {
+      font-size: 1em;
+      color: #2c9188;
+    }
+    
+    .quote-card {
+      background: rgb(136, 204, 170);
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(121, 12, 12, 0.2);
+      padding: 30px;
+      margin: 40px 0;
+      width: 80%;
+      max-width: 500px;
+      text-align: center;
+    }
+    .quote-card p {
+      font-size: 1.3em;
+      margin-bottom: 0.5em;
+    }
+    .quote-card span {
+      font-style: italic;
+      color: #4918bb;
+    }
+    .generate-btn {
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      padding: 12px 24px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+    .generate-btn:hover {
+      background-color: #0056b3;
+    }
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 20px;
+      color: rgb(168, 11, 11);
+    }
+    .actions div {
+      text-align: center;
+      cursor: pointer;
+    }
+    .favorites {
+      background: rgba(109, 88, 138, 0.9);
+      border-radius: 12px;
+      padding: 20px;
+      width: 80%;
+      max-width: 500px;
+      margin-top: 40px;
+    }
+    .favorites h2 {
+      margin-bottom: 10px;
+    }
+    .favorites ul {
+      list-style: none;
+      padding: 0;
+    }
+    .favorites li {
+      margin-bottom: 8px;
+    }
+    .view-all {
+      text-align: right;
+      color: #6450bd;
+      cursor: pointer;
+    }
+  
